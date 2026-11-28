@@ -34,3 +34,5 @@
   if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',init);else init();
   addEventListener('pageshow',function(e){if(e.persisted)d.body.classList.remove('leaving');});
 })();
+
+(function(){const landing=document.querySelector('.landing');if(!landing)return;landing.querySelectorAll('[data-preview]').forEach(a=>{const show=()=>landing.dataset.active=a.dataset.preview;const hide=()=>delete landing.dataset.active;a.addEventListener('pointerenter',show);a.addEventListener('pointerleave',hide);a.addEventListener('focus',show);a.addEventListener('blur',hide);});})();
