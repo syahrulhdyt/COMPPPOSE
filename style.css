@@ -104,3 +104,48 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
  .fullhero .wrap{flex-direction:column;align-items:flex-start}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv,.js .rvi,.js .fullhero>img,.js .fullhero h1,.js .fullhero .links{opacity:1!important;transform:none!important;clip-path:none!important}}
+
+/* Editorial redesign */
+:root{--paper:#f8f8f8;--ink:#005ce3;--serif:"Bodoni Moda","Times New Roman",serif}
+body{font-size:13px}
+body:has(.landing) header{display:none}
+.landing{height:100svh;min-height:460px;position:relative;overflow:hidden;background:var(--bg);color:var(--fg);isolation:isolate}
+.landing-top{position:absolute;top:0;left:0;right:0;display:grid;grid-template-columns:1fr 2fr 1fr;padding:16px 20px;font-size:11px;z-index:5}
+.landing-top span{text-align:center}.landing-top a:last-child{text-align:right}
+.landing-nav{position:absolute;top:39%;left:0;right:0;display:flex;justify-content:center;gap:12vw;z-index:4;font-family:var(--serif);font-size:clamp(18px,2.3vw,34px);text-transform:uppercase}
+.wordmark{position:absolute;bottom:1.5vh;left:0;width:100%;text-align:center;font-family:var(--serif);font-size:15.1vw;line-height:.88;letter-spacing:-.075em;white-space:nowrap;z-index:2;animation:word-in 1s var(--ease) both}
+.wordmark span{font-family:var(--font);font-size:2vw;letter-spacing:0;margin-left:.4vw}
+@keyframes word-in{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.preview-field{position:absolute;inset:0;pointer-events:none;z-index:3}
+.preview{position:absolute;width:10vw;max-width:150px;aspect-ratio:3/4;object-fit:cover;opacity:0;transform:translateY(35px) scale(.92);transition:opacity .4s,transform .65s var(--ease)}
+.preview:nth-child(1){left:5%;top:17%}.preview:nth-child(2){left:23%;top:8%}.preview:nth-child(3){right:6%;top:12%}.preview:nth-child(4){left:13%;bottom:25%}.preview:nth-child(5){right:25%;bottom:18%}.preview:nth-child(6){right:7%;bottom:4%}.preview:nth-child(7){left:30%;bottom:12%;width:16vw}.preview:nth-child(8){right:30%;bottom:12%;width:16vw}
+.landing[data-active="projects"] .project-preview,.landing[data-active="studio"] .studio-preview{opacity:1;transform:none}
+.feature-image{margin:0;background:var(--paper);height:90svh;overflow:hidden}.feature-image img{height:100%;width:100%;object-fit:cover}
+.intro,#projects,#studio,#contact,footer,.swiper{background:var(--paper);color:var(--ink);--muted:rgba(0,92,227,.7);--line:rgba(0,92,227,.35)}
+.intro{max-width:none;display:block;text-align:center;padding:32px 24px 56px}.intro p{margin:12px auto;max-width:90ch}.intro .more{border-color:currentColor}
+#projects .wrap,#studio .wrap,#contact .wrap{max-width:none;padding:0 20px}
+#projects .head{justify-content:center;gap:10px;margin:0 0 20px}
+.head h2,.ttl h3,.case-head h1{font-family:var(--serif);text-transform:uppercase;letter-spacing:.02em}
+#projects .row{min-height:75vh;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr auto;gap:12px;position:relative;padding:12px 0 30px}
+#projects .ttl{grid-column:1;grid-row:1;justify-content:space-between}
+#projects .spec{grid-column:1;grid-row:3;align-self:end;max-width:360px}
+#projects .row .thumb{grid-column:2;grid-row:1/4;align-self:center;aspect-ratio:4/3}
+#projects .row:nth-of-type(even) .ttl{grid-column:2;flex-direction:row-reverse}
+#projects .row:nth-of-type(even) .spec{grid-column:2}
+#projects .row:nth-of-type(even) .thumb{grid-column:1}
+.ttl h3{font-size:clamp(20px,2.5vw,38px)}
+#studio .wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+#studio .head,#studio .list,#studio .tools{grid-column:1/-1}
+.practice-photo img{width:100%;max-height:75vh;object-fit:cover}
+#studio .cols{display:block}#studio .cols p{margin-top:16px;font-size:clamp(16px,1.6vw,24px)}
+@media(max-width:800px){
+body:has(.landing) header{display:block}body:has(.landing) .landing-top{display:none}
+.landing{height:calc(100svh - 56px);min-height:380px}
+.landing-nav{gap:9vw;top:38%}.wordmark{font-size:15vw;bottom:5vh}
+.feature-image{height:65svh}
+#projects .row{min-height:0;display:flex;flex-direction:column;gap:20px;padding:20px 0 40px}
+#projects .row .thumb{width:100%;order:1}#projects .row .spec{order:2;align-self:start}
+#projects .ttl{width:100%}#studio .wrap{grid-template-columns:1fr}
+.preview{width:17vw}.preview:nth-child(7),.preview:nth-child(8){width:23vw}
+}
+@media(prefers-reduced-motion:reduce){.wordmark{animation:none}}
