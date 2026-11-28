@@ -6,47 +6,57 @@
 <title>Project Name 01 — COMPPPOSE</title>
 <meta name="description" content="Case study: Project Name 01 by COMPPPOSE.">
 <meta name="theme-color" content="#005ce3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <header><div class="wrap">
   <a class="logo" href="../index.html">COMPPPOSE</a>
-  <nav><a href="../index.html">Home</a><a href="../index.html#projects">Projects</a><a href="../index.html#studio">Studio</a><a href="https://www.instagram.com/compppose/">Instagram</a></nav>
+  <nav class="main"><a href="../index.html">Home</a><a href="../index.html#projects">Projects</a><a href="../index.html#studio">Studio</a><a href="https://www.instagram.com/compppose/">Instagram</a></nav>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
 </div></header>
+<div class="menu" id="menu"><div class="wrap">
+  <button class="menu-close">Close</button>
+  <nav><a href="../index.html">Home</a><a href="../index.html#projects">Projects</a><a href="../index.html#studio">Studio</a><a href="https://www.instagram.com/compppose/">Instagram</a></nav>
+</div></div>
 
-<main><div class="wrap">
+<main id="top"><div class="wrap">
   <a class="back" href="../index.html#projects">← All projects</a>
-  <!-- COPY THIS FILE FOR EACH NEW PROJECT, then edit the text, images and details -->
+  <!-- COPY THIS FILE FOR EACH NEW PROJECT, then edit the text and replace the dummy image src values -->
   <div class="case-head">
-    <h1>(Project Name 01)</h1>
-    <p class="lead">One or two sentences that sum up the project: what it was, who it was for and what makes it special.</p>
-    <div class="case-spec">
+    <h1 class="rv">(Project Name 01)</h1>
+    <p class="lead rv">One or two sentences that sum up the project: what it was, who it was for and what makes it special.</p>
+    <div class="case-spec rv">
       <div class="spec"><div><span>Project →</span>Project Name 01</div><div><span>Client →</span>Client name</div><div><span>Location →</span>City, Country</div></div>
       <div class="spec"><div><span>Category →</span>3D Product Design</div><div><span>Year →</span>2026</div><div><span>Tools →</span>Fusion 360, KeyShot</div></div>
     </div>
   </div>
 
-  <div class="cover thumb">Cover image<!-- <img src="../images/project-01/cover.jpg" alt="Project Name 01 final render"> --></div>
+  <div class="cover thumb rvi"><img src="https://picsum.photos/seed/comppose-cover/1600/900" alt="Project Name 01 final render"></div>
 
-  <div class="case-sec"><h2>(Brief)</h2><p>Describe the client’s request, the size or location, the budget or deadline, and the main challenge you needed to solve.</p></div>
+  <div class="case-sec"><h2 class="rv">(Brief)</h2><p class="rv">Describe the client’s request, the size or location, the budget or deadline, and the main challenge you needed to solve.</p></div>
 
-  <div class="case-sec"><h2>(Process)</h2><p>Explain how you approached it: references, sketches, 3D massing, material choices and the revisions that shaped the final design.</p>
+  <div class="case-sec"><h2 class="rv">(Process)</h2><p class="rv">Explain how you approached it: references, sketches, 3D massing, material choices and the revisions that shaped the final design.</p>
     <div class="shots">
-      <div class="thumb">Process image 1<!-- <img src="../images/project-01/process-1.jpg" alt="Sketch"> --></div>
-      <div class="thumb">Process image 2<!-- <img src="../images/project-01/process-2.jpg" alt="3D model"> --></div>
+      <div class="thumb rvi"><img src="https://picsum.photos/seed/comppose-pr1/1000/750" alt="Sketch" loading="lazy"></div>
+      <div class="thumb rvi"><img src="https://picsum.photos/seed/comppose-pr2/1000/750" alt="3D model" loading="lazy"></div>
     </div>
   </div>
 
-  <div class="case-sec"><h2>(Result)</h2><p>Describe the final design and the outcome: what was delivered, whether it was built, and what the client said.</p>
+  <div class="case-sec"><h2 class="rv">(Result)</h2><p class="rv">Describe the final design and the outcome: what was delivered, whether it was built, and what the client said.</p>
     <div class="shots">
-      <div class="thumb">Final render 1<!-- <img src="../images/project-01/final-1.jpg" alt="Final render"> --></div>
-      <div class="thumb">Final render 2<!-- <img src="../images/project-01/final-2.jpg" alt="Detail view"> --></div>
+      <div class="thumb rvi"><img src="https://picsum.photos/seed/comppose-fr1/1000/750" alt="Final render" loading="lazy"></div>
+      <div class="thumb rvi"><img src="https://picsum.photos/seed/comppose-fr2/1000/750" alt="Detail view" loading="lazy"></div>
     </div>
   </div>
 
-  <div class="next"><h2>Have a similar project?</h2><a class="btn" href="../index.html#contact">Get in touch</a></div>
+  <div class="next rv"><h2>Have a similar project?</h2><a class="btn" href="../index.html#contact">Get in touch</a></div>
 </div></main>
-
-<footer><div class="wrap"><span>© <script>document.write(new Date().getFullYear())</script> COMPPPOSE</span><a href="../index.html">Home</a></div></footer>
+<footer><div class="wrap"><span>© <script>document.write(new Date().getFullYear())</script> COMPPPOSE</span><a href="#top">Back to top ↑</a></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js" defer></script>
+<script src="../main.js" defer></script>
 </body>
 </html>

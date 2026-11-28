@@ -6,74 +6,97 @@
 <title>COMPPPOSE — 3D Product &amp; Spatial Design Studio</title>
 <meta name="description" content="COMPPPOSE is a 3D design studio for product design, booth design, environmental design and installation design.">
 <meta name="theme-color" content="#005ce3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <header><div class="wrap">
-  <a class="logo" href="#top">COMPPPOSE</a>
-  <nav><a href="#top">Home</a><a href="#projects">Projects</a><a href="#studio">Studio</a><a href="https://www.instagram.com/compppose/">Instagram</a></nav>
+  <a class="logo" href="index.html">COMPPPOSE</a>
+  <nav class="main"><a href="index.html">Home</a><a href="index.html#projects">Projects</a><a href="index.html#studio">Studio</a><a href="https://www.instagram.com/compppose/">Instagram</a></nav>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
 </div></header>
+<div class="menu" id="menu"><div class="wrap">
+  <button class="menu-close">Close</button>
+  <nav><a href="index.html">Home</a><a href="index.html#projects">Projects</a><a href="index.html#studio">Studio</a><a href="https://www.instagram.com/compppose/">Instagram</a></nav>
+</div></div>
 
 <main id="top">
-<div class="wrap hero">
-  <h1>3D design for products &amp; spaces.</h1>
-  <p>COMPPPOSE is a 3D design studio. We turn concepts into precise models and photorealistic renders, ready to present, approve and build.</p>
+<div class="fullhero">
+  <!-- DUMMY IMAGE: replace the src with images/hero.jpg once you have your own render -->
+  <img src="https://picsum.photos/seed/comppose-hero/1600/2000" alt="COMPPPOSE featured project">
+  <div class="wrap">
+    <h1>3D design for products &amp; spaces.</h1>
+    <div class="links"><a href="#projects">(Projects)</a><a href="#studio">(Studio)</a></div>
+  </div>
 </div>
+
+<div class="wrap intro">
+  <span class="lbl rv">Featured</span>
+  <div class="rv">
+    <p><strong>COMPPPOSE</strong> is a 3D design studio for products, booths, environments and installations. We turn concepts into precise models and photorealistic renders, ready to present, approve and build.</p>
+    <a class="more" href="projects/project-01.html">View Project</a>
+  </div>
+</div>
+<!-- DUMMY IMAGES: replace each src with images/gallery-1.jpg ... gallery-7.jpg -->
+<div class="swiper"><div class="swiper-wrapper"><div class="swiper-slide"><div class="thumb rvi"><img src="https://picsum.photos/seed/comppose-g1/600/800" alt="Gallery image 1" loading="lazy"></div></div><div class="swiper-slide"><div class="thumb rvi"><img src="https://picsum.photos/seed/comppose-g2/600/800" alt="Gallery image 2" loading="lazy"></div></div><div class="swiper-slide"><div class="thumb rvi"><img src="https://picsum.photos/seed/comppose-g3/600/800" alt="Gallery image 3" loading="lazy"></div></div><div class="swiper-slide"><div class="thumb rvi"><img src="https://picsum.photos/seed/comppose-g4/600/800" alt="Gallery image 4" loading="lazy"></div></div><div class="swiper-slide"><div class="thumb rvi"><img src="https://picsum.photos/seed/comppose-g5/600/800" alt="Gallery image 5" loading="lazy"></div></div><div class="swiper-slide"><div class="thumb rvi"><img src="https://picsum.photos/seed/comppose-g6/600/800" alt="Gallery image 6" loading="lazy"></div></div><div class="swiper-slide"><div class="thumb rvi"><img src="https://picsum.photos/seed/comppose-g7/600/800" alt="Gallery image 7" loading="lazy"></div></div></div></div>
 
 <section id="projects"><div class="wrap">
   <div class="head"><h2>(Projects)</h2><span class="lbl">Overview</span></div>
-  <!-- Replace each placeholder: put your render in /images/project-0X and uncomment the <img> line -->
-  <a class="row" href="projects/project-01.html">
+  <a class="row rv" href="projects/project-01.html">
     <div class="ttl"><span class="n">1</span><h3>(Project Name 01)</h3></div>
     <div class="spec"><div><span>Project →</span>Project Name 01</div><div><span>Location →</span>City, Country</div><div><span>Category →</span>3D Product Design</div><div><span>Year →</span>2026</div></div>
-    <div class="thumb">Project image<!-- <img src="images/project-01/cover.jpg" alt="Project Name 01"> --></div>
+    <div class="thumb rvi"><img src="https://picsum.photos/seed/comppose-p1/800/600" alt="Project Name 01" loading="lazy"></div>
   </a>
-  <a class="row" href="#">
+  <a class="row rv" href="#">
     <div class="ttl"><span class="n">2</span><h3>(Project Name 02)</h3></div>
     <div class="spec"><div><span>Project →</span>Project Name 02</div><div><span>Location →</span>City, Country</div><div><span>Category →</span>Booth Design</div><div><span>Year →</span>2026</div></div>
-    <div class="thumb">Project image<!-- <img src="images/project-02/cover.jpg" alt="Project Name 02"> --></div>
+    <div class="thumb rvi"><img src="https://picsum.photos/seed/comppose-p2/800/600" alt="Project Name 02" loading="lazy"></div>
   </a>
-  <a class="row" href="#">
+  <a class="row rv" href="#">
     <div class="ttl"><span class="n">3</span><h3>(Project Name 03)</h3></div>
     <div class="spec"><div><span>Project →</span>Project Name 03</div><div><span>Location →</span>City, Country</div><div><span>Category →</span>Environmental Design</div><div><span>Year →</span>2025</div></div>
-    <div class="thumb">Project image<!-- <img src="images/project-03/cover.jpg" alt="Project Name 03"> --></div>
+    <div class="thumb rvi"><img src="https://picsum.photos/seed/comppose-p3/800/600" alt="Project Name 03" loading="lazy"></div>
   </a>
-  <a class="row" href="#">
+  <a class="row rv" href="#">
     <div class="ttl"><span class="n">4</span><h3>(Project Name 04)</h3></div>
     <div class="spec"><div><span>Project →</span>Project Name 04</div><div><span>Location →</span>City, Country</div><div><span>Category →</span>Installation Design</div><div><span>Year →</span>2025</div></div>
-    <div class="thumb">Project image<!-- <img src="images/project-04/cover.jpg" alt="Project Name 04"> --></div>
+    <div class="thumb rvi"><img src="https://picsum.photos/seed/comppose-p4/800/600" alt="Project Name 04" loading="lazy"></div>
   </a>
-  <a class="row" href="#">
+  <a class="row rv" href="#">
     <div class="ttl"><span class="n">5</span><h3>(Project Name 05)</h3></div>
     <div class="spec"><div><span>Project →</span>Project Name 05</div><div><span>Location →</span>City, Country</div><div><span>Category →</span>Furniture Design</div><div><span>Year →</span>2025</div></div>
-    <div class="thumb">Project image<!-- <img src="images/project-05/cover.jpg" alt="Project Name 05"> --></div>
+    <div class="thumb rvi"><img src="https://picsum.photos/seed/comppose-p5/800/600" alt="Project Name 05" loading="lazy"></div>
   </a>
-  <a class="row" href="#">
+  <a class="row rv" href="#">
     <div class="ttl"><span class="n">6</span><h3>(Project Name 06)</h3></div>
     <div class="spec"><div><span>Project →</span>Project Name 06</div><div><span>Location →</span>City, Country</div><div><span>Category →</span>Signage &amp; Display</div><div><span>Year →</span>2024</div></div>
-    <div class="thumb">Project image<!-- <img src="images/project-06/cover.jpg" alt="Project Name 06"> --></div>
+    <div class="thumb rvi"><img src="https://picsum.photos/seed/comppose-p6/800/600" alt="Project Name 06" loading="lazy"></div>
   </a>
 </div></section>
 
 <section id="studio"><div class="wrap">
   <div class="head"><h2>(Studio)</h2></div>
   <div class="cols">
-    <span class="lbl">About</span>
-    <p>We design products, booths, environments and installations in 3D, from first sketch to final render.</p>
+    <span class="lbl rv">About</span>
+    <p class="rv">We design products, booths, environments and installations in 3D, from first sketch to final render.</p>
   </div>
-  <div class="list"><div><b>1</b>(3D Product Design)</div><div><b>2</b>(Booth Design)</div><div><b>3</b>(Environmental Design)</div><div><b>4</b>(Installation Design)</div></div>
-  <p class="tools">Tools → Fusion 360 · SketchUp · KeyShot · Photoshop · Illustrator · Figma</p>
+  <div class="list"><div class="rv"><b>1</b>(3D Product Design)</div><div class="rv"><b>2</b>(Booth Design)</div><div class="rv"><b>3</b>(Environmental Design)</div><div class="rv"><b>4</b>(Installation Design)</div></div>
+  <p class="tools rv">Tools → Fusion 360 · SketchUp · KeyShot · Photoshop · Illustrator · Figma</p>
 </div></section>
 
 <section id="contact"><div class="wrap">
   <div class="head"><h2>(Contact)</h2></div>
-  <div class="people">
-    <p><span class="lbl">Studio</span>COMPPPOSE<br><a href="mailto:hello@comppose.com">hello@comppose.com</a></p>
-    <p><span class="lbl">Elsewhere</span><a href="https://www.instagram.com/compppose/">Instagram</a><br><a href="https://www.behance.net/compppose">Behance</a></p>
+  <div class="people rv">
+    <p>Natalie Sarah<br><span class="lbl">(Founder &amp; 3D Designer)</span><br><a href="mailto:hello@comppose.com">hello@comppose.com</a></p>
+    <p><a href="https://www.instagram.com/compppose/">Instagram</a><br><a href="https://www.behance.net/compppose">Behance</a></p>
   </div>
 </div></section>
 </main>
-
 <footer><div class="wrap"><span>© <script>document.write(new Date().getFullYear())</script> COMPPPOSE</span><a href="#top">Back to top ↑</a></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js" defer></script>
+<script src="main.js" defer></script>
 </body>
 </html>
