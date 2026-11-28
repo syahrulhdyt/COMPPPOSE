@@ -106,7 +106,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv,.js .rvi,.js .fullhero>img,.js .fullhero h1,.js .fullhero .links{opacity:1!important;transform:none!important;clip-path:none!important}}
 
 /* Editorial redesign */
-:root{--paper:#f8f8f8;--ink:#005ce3;--serif:"Bodoni Moda","Times New Roman",serif}
+:root{--paper:#f8f8f8;--ink:#005ce3;--serif:"adobe-caslon-pro","Times New Roman",serif}
 body{font-size:13px}
 body:has(.landing) header{display:none}
 .landing{height:100svh;min-height:460px;position:relative;overflow:hidden;background:var(--bg);color:var(--fg);isolation:isolate}
