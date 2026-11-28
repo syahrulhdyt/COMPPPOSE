@@ -6,93 +6,47 @@
 <title>Project Name 01 — COMPPPOSE</title>
 <meta name="description" content="Case study: Project Name 01 by COMPPPOSE.">
 <meta name="theme-color" content="#005ce3">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
 <header><div class="wrap">
-  <a class="logo" href="index.html">COMPPPOSE</a>
-  <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-nav" aria-expanded="false">
-    <span></span><span></span><span></span>
-  </button>
-  <nav id="primary-nav"><a href="index.html#services">Services</a><a href="index.html#work">Work</a><a href="index.html#contact">Contact</a></nav>
+  <a class="logo" href="../index.html">COMPPPOSE</a>
+  <nav><a href="../index.html">Home</a><a href="../index.html#projects">Projects</a><a href="../index.html#studio">Studio</a><a href="https://www.instagram.com/compppose/">Instagram</a></nav>
 </div></header>
 
-<main>
-<div class="wrap">
-  <a class="back" href="index.html#work">← Back to all work</a>
-
+<main><div class="wrap">
+  <a class="back" href="../index.html#projects">← All projects</a>
+  <!-- COPY THIS FILE FOR EACH NEW PROJECT, then edit the text, images and details -->
   <div class="case-head">
-    <div class="tag">Booth Design</div>
-    <!-- COPY THIS FILE FOR EACH NEW PROJECT, then edit the text, images and tags below -->
-    <h1>Project Name 01</h1>
+    <h1>(Project Name 01)</h1>
     <p class="lead">One or two sentences that sum up the project: what it was, who it was for and what makes it special.</p>
-    <dl class="meta">
-      <div><dt>Client</dt><dd>Client name</dd></div>
-      <div><dt>Year</dt><dd>2026</dd></div>
-      <div><dt>Role</dt><dd>3D design &amp; rendering</dd></div>
-      <div><dt>Tools</dt><dd>Fusion 360, KeyShot</dd></div>
-    </dl>
-  </div>
-
-  <div class="cover thumb">Cover image<!-- <img src="images/project-01/cover.jpg" alt="Project Name 01 final render"> --></div>
-
-  <div class="case-sec">
-    <h2>The brief</h2>
-    <p>Describe the client’s request, the size or location, the budget or deadline, and the main challenge you needed to solve.</p>
-  </div>
-
-  <div class="case-sec" style="padding-top:0">
-    <h2>The process</h2>
-    <p>Explain how you approached it: references, sketches, 3D massing, material choices and the revisions that shaped the final design.</p>
-    <div class="grid shots">
-      <div class="thumb">Process image 1<!-- <img src="images/project-01/process-1.jpg" alt="Sketch"> --></div>
-      <div class="thumb">Process image 2<!-- <img src="images/project-01/process-2.jpg" alt="3D model"> --></div>
+    <div class="case-spec">
+      <div class="spec"><div><span>Project →</span>Project Name 01</div><div><span>Client →</span>Client name</div><div><span>Location →</span>City, Country</div></div>
+      <div class="spec"><div><span>Category →</span>3D Product Design</div><div><span>Year →</span>2026</div><div><span>Tools →</span>Fusion 360, KeyShot</div></div>
     </div>
   </div>
 
-  <div class="case-sec" style="padding-top:0">
-    <h2>The result</h2>
-    <p>Describe the final design and the outcome: what was delivered, whether it was built, and what the client said.</p>
-    <div class="grid shots">
-      <div class="thumb">Final render 1<!-- <img src="images/project-01/final-1.jpg" alt="Final render"> --></div>
-      <div class="thumb">Final render 2<!-- <img src="images/project-01/final-2.jpg" alt="Detail view"> --></div>
+  <div class="cover thumb">Cover image<!-- <img src="../images/project-01/cover.jpg" alt="Project Name 01 final render"> --></div>
+
+  <div class="case-sec"><h2>(Brief)</h2><p>Describe the client’s request, the size or location, the budget or deadline, and the main challenge you needed to solve.</p></div>
+
+  <div class="case-sec"><h2>(Process)</h2><p>Explain how you approached it: references, sketches, 3D massing, material choices and the revisions that shaped the final design.</p>
+    <div class="shots">
+      <div class="thumb">Process image 1<!-- <img src="../images/project-01/process-1.jpg" alt="Sketch"> --></div>
+      <div class="thumb">Process image 2<!-- <img src="../images/project-01/process-2.jpg" alt="3D model"> --></div>
     </div>
   </div>
 
-  <div class="next">
-    <h2>Have a similar project?</h2>
-    <a class="btn" href="index.html#contact" style="margin-top:0">Start a project</a>
+  <div class="case-sec"><h2>(Result)</h2><p>Describe the final design and the outcome: what was delivered, whether it was built, and what the client said.</p>
+    <div class="shots">
+      <div class="thumb">Final render 1<!-- <img src="../images/project-01/final-1.jpg" alt="Final render"> --></div>
+      <div class="thumb">Final render 2<!-- <img src="../images/project-01/final-2.jpg" alt="Detail view"> --></div>
+    </div>
   </div>
-</div>
-</main>
 
-<footer><div class="wrap"><span>© <script>document.write(new Date().getFullYear())</script> COMPPPOSE</span><span>3D Product &amp; Spatial Design Studio</span></div></footer>
+  <div class="next"><h2>Have a similar project?</h2><a class="btn" href="../index.html#contact">Get in touch</a></div>
+</div></main>
 
-<script>
-(() => {
-  const toggle = document.querySelector('.menu-toggle');
-  const nav = document.querySelector('#primary-nav');
-  if (!toggle || !nav) return;
-
-  const closeMenu = () => {
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-label', 'Open navigation menu');
-    nav.classList.remove('is-open');
-  };
-
-  toggle.addEventListener('click', () => {
-    const isOpen = toggle.getAttribute('aria-expanded') === 'true';
-    toggle.setAttribute('aria-expanded', String(!isOpen));
-    toggle.setAttribute('aria-label', isOpen ? 'Open navigation menu' : 'Close navigation menu');
-    nav.classList.toggle('is-open', !isOpen);
-  });
-
-  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape') closeMenu();
-  });
-})();
-</script>
-
+<footer><div class="wrap"><span>© <script>document.write(new Date().getFullYear())</script> COMPPPOSE</span><a href="../index.html">Home</a></div></footer>
 </body>
 </html>
